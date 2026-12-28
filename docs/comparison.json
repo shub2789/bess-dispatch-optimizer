@@ -1,0 +1,32 @@
+[
+  {
+    "capacity_kwh": 0.0,
+    "peak_kw": 120.572,
+    "grid_kwh": 764.214,
+    "delivered_kwh": 0.0,
+    "curtailed_kwh": 591.413,
+    "energy_inr": 7600.024,
+    "wear_inr": 0.0,
+    "objective_inr": 8805.744
+  },
+  {
+    "capacity_kwh": 200.0,
+    "peak_kw": 74.828,
+    "grid_kwh": 612.214,
+    "delivered_kwh": 152.0,
+    "curtailed_kwh": 422.9919,
+    "energy_inr": 5862.748,
+    "wear_inr": 76.0,
+    "objective_inr": 6687.028
+  },
+  {
+    "capacity_kwh": 300.0,
+    "peak_kw": 59.628,
+    "grid_kwh": 536.214,
+    "delivered_kwh": 228.0,
+    "curtailed_kwh": 338.7814,
+    "energy_inr": 5011.548,
+    "wear_inr": 114.0,
+    "objective_inr": 5721.828
+  }
+]

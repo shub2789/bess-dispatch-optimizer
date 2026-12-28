@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="402" viewBox="0 0 1040 402">
+<title>Evening grid demand with battery storage</title>
+<rect width="1040" height="402" fill="#0a2530" rx="18"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="38" y="50" font-size="27" font-weight="700" text-anchor="start" fill="#ebf8f7">Evening grid demand with battery storage</text>
+<text x="39" y="82" font-size="16" font-weight="400" text-anchor="start" fill="#abc5c8">Hourly grid import in kW    /    100 kW inverter    /    One simulated retail day</text>
+<text x="1001" y="47" font-size="15" font-weight="700" text-anchor="end" fill="#6de0ba">SYNTHETIC DATA</text>
+<path d="M84 117 L109 117" stroke="#ffc373" stroke-width="4"/>
+<text x="120" y="123" font-size="16" font-weight="400" text-anchor="start" fill="#ebf8f7">Solar only</text>
+<path d="M295 117 L320 117" stroke="#86b4ff" stroke-width="4"/>
+<text x="331" y="123" font-size="16" font-weight="400" text-anchor="start" fill="#ebf8f7">Solar + 200 kWh</text>
+<path d="M550 117 L575 117" stroke="#6de0ba" stroke-width="4"/>
+<text x="586" y="123" font-size="16" font-weight="400" text-anchor="start" fill="#ebf8f7">Solar + 300 kWh</text>
+<path d="M84 340.0 L972 340.0" stroke="#284855" stroke-width="1"/>
+<text x="66" y="345.0" font-size="16" font-weight="400" text-anchor="end" fill="#abc5c8">0</text>
+<path d="M84 296.2 L972 296.2" stroke="#284855" stroke-width="1"/>
+<text x="66" y="301.2" font-size="16" font-weight="400" text-anchor="end" fill="#abc5c8">30</text>
+<path d="M84 252.4 L972 252.4" stroke="#284855" stroke-width="1"/>
+<text x="66" y="257.4" font-size="16" font-weight="400" text-anchor="end" fill="#abc5c8">60</text>
+<path d="M84 208.6 L972 208.6" stroke="#284855" stroke-width="1"/>
+<text x="66" y="213.6" font-size="16" font-weight="400" text-anchor="end" fill="#abc5c8">90</text>
+<path d="M84 164.8 L972 164.8" stroke="#284855" stroke-width="1"/>
+<text x="66" y="169.8" font-size="16" font-weight="400" text-anchor="end" fill="#abc5c8">120</text>
+<text x="84" y="375" font-size="16" font-weight="400" text-anchor="middle" fill="#abc5c8">00:00</text>
+<text x="195" y="375" font-size="16" font-weight="400" text-anchor="middle" fill="#abc5c8">03:00</text>
+<text x="306" y="375" font-size="16" font-weight="400" text-anchor="middle" fill="#abc5c8">06:00</text>
+<text x="417" y="375" font-size="16" font-weight="400" text-anchor="middle" fill="#abc5c8">09:00</text>
+<text x="528" y="375" font-size="16" font-weight="400" text-anchor="middle" fill="#abc5c8">12:00</text>
+<text x="639" y="375" font-size="16" font-weight="400" text-anchor="middle" fill="#abc5c8">15:00</text>
+<text x="750" y="375" font-size="16" font-weight="400" text-anchor="middle" fill="#abc5c8">18:00</text>
+<text x="861" y="375" font-size="16" font-weight="400" text-anchor="middle" fill="#abc5c8">21:00</text>
+<text x="972" y="375" font-size="16" font-weight="400" text-anchor="middle" fill="#abc5c8">24:00</text>
+<polyline points="84,315.84 121,315.84 121,317.92 158,317.92 158,313.80 195,313.80 195,310.89 232,310.89 232,319.62 269,319.62 269,313.89 306,313.89 306,318.51 343,318.51 343,340.00 380,340.00 380,340.00 417,340.00 417,340.00 454,340.00 454,340.00 491,340.00 491,340.00 528,340.00 528,340.00 565,340.00 565,340.00 602,340.00 602,340.00 639,340.00 639,328.52 676,328.52 676,257.61 713,257.61 713,199.10 750,199.10 750,172.81 787,172.81 787,163.96 824,163.96 824,182.41 861,182.41 861,213.55 898,213.55 898,290.96 935,290.96 935,304.84 972,304.84" fill="none" stroke="#ffc373" stroke-width="3.8" stroke-linejoin="round"/>
+<text x="677" y="156.96488" font-size="17" font-weight="700" text-anchor="end" fill="#ffc373">120.6 kW</text>
+<path d="M605 163.96488 L787 163.96488" stroke="#ffc373" stroke-width="1"/>
+<polyline points="84,315.84 121,315.84 121,317.92 158,317.92 158,313.80 195,313.80 195,310.89 232,310.89 232,319.62 269,319.62 269,313.89 306,313.89 306,318.51 343,318.51 343,340.00 380,340.00 380,340.00 417,340.00 417,340.00 454,340.00 454,340.00 491,340.00 491,340.00 528,340.00 528,340.00 565,340.00 565,340.00 602,340.00 602,340.00 639,340.00 639,328.52 676,328.52 676,257.61 713,257.61 713,230.75 750,230.75 750,230.75 787,230.75 787,230.75 824,230.75 824,230.75 861,230.75 861,230.75 898,230.75 898,290.96 935,290.96 935,304.84 972,304.84" fill="none" stroke="#86b4ff" stroke-width="3.8" stroke-linejoin="round"/>
+<text x="677" y="223.75112000000001" font-size="17" font-weight="700" text-anchor="end" fill="#86b4ff">74.8 kW</text>
+<path d="M605 230.75112000000001 L713 230.75112000000001" stroke="#86b4ff" stroke-width="1"/>
+<polyline points="84,315.84 121,315.84 121,317.92 158,317.92 158,313.80 195,313.80 195,310.89 232,310.89 232,319.62 269,319.62 269,313.89 306,313.89 306,318.51 343,318.51 343,340.00 380,340.00 380,340.00 417,340.00 417,340.00 454,340.00 454,340.00 491,340.00 491,340.00 528,340.00 528,340.00 565,340.00 565,340.00 602,340.00 602,340.00 639,340.00 639,328.52 676,328.52 676,257.61 713,257.61 713,252.94 750,252.94 750,252.94 787,252.94 787,252.94 824,252.94 824,252.94 861,252.94 861,252.94 898,252.94 898,290.96 935,290.96 935,304.84 972,304.84" fill="none" stroke="#6de0ba" stroke-width="3.8" stroke-linejoin="round"/>
+<text x="677" y="245.94312000000002" font-size="17" font-weight="700" text-anchor="end" fill="#6de0ba">59.6 kW</text>
+<path d="M605 252.94312000000002 L713 252.94312000000002" stroke="#6de0ba" stroke-width="1"/>
+</g></svg>
